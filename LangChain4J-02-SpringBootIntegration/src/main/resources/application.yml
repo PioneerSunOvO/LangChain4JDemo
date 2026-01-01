@@ -1,0 +1,12 @@
+server:
+  port: 2002
+
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: sk-c6d73787b71b4b3bbbc5a2ab1e828da8
+      model-name: deepseek-chat
+      base-url: https://api.deepseek.com/v1
+      log-requests: true
+      log-responses: true
+

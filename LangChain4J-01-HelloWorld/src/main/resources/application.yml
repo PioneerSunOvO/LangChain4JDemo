@@ -1,5 +1,5 @@
 server:
-  port: 8888
+  port: 2001
 
 lang-chain4j:
   deepseek:

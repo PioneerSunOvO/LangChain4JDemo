@@ -1,0 +1,12 @@
+server:
+  port: 2003
+
+lang-chain4j:
+  deepseek:
+    api-key: sk-c6d73787b71b4b3bbbc5a2ab1e828da8
+    model: deepseek-chat
+    url: https://api.deepseek.com/v1
+  xiaomi:
+    api-key: sk-cp8nnoy6x2erg7sx6o5ov64dgbuh03s7qg7ad8i6vvbgg7qu
+    model: mimo-v2-flash
+    url: https://api.xiaomimimo.com/v1

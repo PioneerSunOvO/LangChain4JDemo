@@ -13,6 +13,9 @@
 
     <modules>
         <module>LangChain4J-01-HelloWorld</module>
+        <module>LangChain4J-02-SpringBootIntegration</module>
+        <module>LangChain4J-03-HighApi</module>
+        <module>LangChain4J-04-Parameter</module>
     </modules>
 
 
