@@ -10,3 +10,7 @@ lang-chain4j:
     api-key: sk-cp8nnoy6x2erg7sx6o5ov64dgbuh03s7qg7ad8i6vvbgg7qu
     model: mimo-v2-flash
     url: https://api.xiaomimimo.com/v1
+  qwen:
+    api-key: sk-c3a42123686b430eab76bacc4ed8bee8
+    model: qwen-plus
+    url: https://dashscope.aliyuncs.com/compatible-mode/v1

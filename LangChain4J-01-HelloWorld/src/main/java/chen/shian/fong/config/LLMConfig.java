@@ -25,6 +25,9 @@ public class LLMConfig
     @NestedConfigurationProperty
     private LLMConfigProperties xiaomi;
 
+    @NestedConfigurationProperty
+    private LLMConfigProperties qwen;
+
     @Data
     static class LLMConfigProperties
     {
@@ -54,6 +57,16 @@ public class LLMConfig
                 .apiKey(xiaomi.getApiKey())
                 .modelName(xiaomi.getModel())
                 .baseUrl(xiaomi.getUrl())
+                .build();
+    }
+
+    @Bean("qwen")
+    public OpenAiChatModel qwenModel()
+    {
+        return OpenAiChatModel.builder()
+                .apiKey(qwen.getApiKey())
+                .modelName(qwen.getModel())
+                .baseUrl(qwen.getUrl())
                 .build();
     }
 

@@ -13,8 +13,8 @@ import org.springframework.web.bind.annotation.RestController;
  * @since : 2026-01-01
  */
 @RestController
-@RequestMapping("/langchain4j/hello")
-public class HelloController
+@RequestMapping("/langchain4j/parameter")
+public class ParameterController
 {
     @Resource(name = "deepseek")
     private OpenAiChatModel deepseek;
