@@ -1,6 +1,7 @@
 package chen.shian.fong.config;
 
 import dev.langchain4j.model.openai.OpenAiChatModel;
+import jakarta.annotation.Resource;
 import lombok.Data;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.context.properties.ConfigurationProperties;
@@ -13,15 +14,16 @@ import org.springframework.context.annotation.Configuration;
  * @author : i Seeing.
  * @since : 2026-01-01
  */
+@Data
 @Configuration
 @ConfigurationProperties(prefix = "lang-chain4j")
 public class LLMConfig
 {
     @NestedConfigurationProperty
-    private LLMConfigProperties deepseek = new LLMConfigProperties();
+    private LLMConfigProperties deepseek;
 
     @NestedConfigurationProperty
-    private LLMConfigProperties xiaomi = new LLMConfigProperties();
+    private LLMConfigProperties xiaomi;
 
     @Data
     static class LLMConfigProperties
@@ -36,7 +38,7 @@ public class LLMConfig
 
 
     @Bean("deepseek")
-    public OpenAiChatModel deepseek()
+    public OpenAiChatModel deepseekModel()
     {
         return OpenAiChatModel.builder()
                 .apiKey(deepseek.getApiKey())
@@ -46,7 +48,7 @@ public class LLMConfig
     }
 
     @Bean("xiaomi")
-    public OpenAiChatModel xiaomi()
+    public OpenAiChatModel xiaomiModel()
     {
         return OpenAiChatModel.builder()
                 .apiKey(xiaomi.getApiKey())

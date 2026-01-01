@@ -2,7 +2,7 @@ server:
   port: 8888
 
 lang-chain4j:
-  deepSeek:
+  deepseek:
     api-key: sk-c6d73787b71b4b3bbbc5a2ab1e828da8
     model: deepseek-chat
     url: https://api.deepseek.com/v1
