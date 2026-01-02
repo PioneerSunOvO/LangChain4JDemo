@@ -18,7 +18,7 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @Slf4j
 @RestController
-@RequestMapping("/langchain4j/stream")
+@RequestMapping("/langchain4j/memory")
 public class MemoryController
 {
     @Resource(name = "deepseek")

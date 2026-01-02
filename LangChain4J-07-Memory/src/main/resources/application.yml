@@ -1,5 +1,5 @@
 server:
-  port: 2006
+  port: 2007
   servlet:
     encoding:
       charset: UTF-8
