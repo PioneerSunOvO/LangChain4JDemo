@@ -1,0 +1,21 @@
+server:
+  port: 2006
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+lang-chain4j:
+  deepseek:
+    api-key: ${ai_deepseek}
+    model: deepseek-chat
+    url: https://api.deepseek.com/v1
+  xiaomi:
+    api-key: ${ai_xiaomi}
+    model: mimo-v2-flash
+    url: https://api.xiaomimimo.com/v1
+  qwen:
+    api-key: ${ai_qwen}
+    model: qwen-vl-max
+    url: https://dashscope.aliyuncs.com/compatible-mode/v1

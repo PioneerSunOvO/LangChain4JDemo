@@ -18,6 +18,7 @@
         <module>LangChain4J-04-Parameter</module>
         <module>LangChain4J-05-Image</module>
         <module>LangChain4J-06-Stream</module>
+        <module>LangChain4J-07-Memory</module>
     </modules>
 
 
