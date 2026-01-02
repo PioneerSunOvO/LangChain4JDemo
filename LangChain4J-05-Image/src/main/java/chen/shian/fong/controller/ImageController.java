@@ -97,7 +97,7 @@ public class ImageController
 
         ImageSynthesisParam param =
                 ImageSynthesisParam.builder()
-                                   .apiKey("sk-c3a42123686b430eab76bacc4ed8bee8")
+                                   .apiKey("${ai_qwen}")
                                    .model(ImageSynthesis.Models.WANX_V1)
                                    .prompt(prompt)
                                    .style("<watercolor>")

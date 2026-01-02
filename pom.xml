@@ -17,6 +17,7 @@
         <module>LangChain4J-03-HighApi</module>
         <module>LangChain4J-04-Parameter</module>
         <module>LangChain4J-05-Image</module>
+        <module>LangChain4J-06-Stream</module>
     </modules>
 
 
