@@ -3,11 +3,13 @@ package chen.shian.fong.config;
 import chen.shian.fong.service.HistoryAssistant;
 import chen.shian.fong.service.LawAssistant;
 import dev.langchain4j.memory.chat.MessageWindowChatMemory;
+import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.chat.StreamingChatModel;
 import dev.langchain4j.model.openai.OpenAiChatModel;
 import dev.langchain4j.model.openai.OpenAiStreamingChatModel;
 import dev.langchain4j.service.AiServices;
 import lombok.Data;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.boot.context.properties.NestedConfigurationProperty;
 import org.springframework.context.annotation.Bean;
@@ -105,19 +107,19 @@ public class LLMConfig
     }
 
     @Bean("xioamiLawModel")
-    public LawAssistant xioamiLawModel()
+    public LawAssistant xioamiLawModel(@Qualifier("xiaomi")ChatModel chatModel)
     {
         return AiServices.builder(LawAssistant.class)
-                         .chatModel(xiaomiModel())
+                         .chatModel(chatModel)
                          .chatMemory(MessageWindowChatMemory.withMaxMessages(20))
                          .build();
     }
 
     @Bean("xioamiHistoryModel")
-    public HistoryAssistant xioamiHistoryModel()
+    public HistoryAssistant xioamiHistoryModel(@Qualifier("xiaomi")ChatModel chatModel)
     {
         return AiServices.builder(HistoryAssistant.class)
-                         .chatModel(xiaomiModel())
+                         .chatModel(chatModel)
                          .chatMemory(MessageWindowChatMemory.withMaxMessages(20))
                          .build();
     }

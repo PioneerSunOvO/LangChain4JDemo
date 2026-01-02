@@ -20,6 +20,7 @@
         <module>LangChain4J-06-Stream</module>
         <module>LangChain4J-07-Memory</module>
         <module>LangChain4J-08-Prompt</module>
+        <module>LangChain4J-09-Persistence</module>
     </modules>
 
 
