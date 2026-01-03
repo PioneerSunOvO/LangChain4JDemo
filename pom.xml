@@ -22,6 +22,8 @@
         <module>LangChain4J-08-Prompt</module>
         <module>LangChain4J-09-Persistence</module>
         <module>LangChain4J-10-FunctionCall</module>
+        <module>LangChain4J-11-Embedding</module>
+        <module>LangChain4J-12-RAG</module>
     </modules>
 
 

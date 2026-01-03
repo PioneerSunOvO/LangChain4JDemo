@@ -1,0 +1,47 @@
+server:
+  port: 2012
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+lang-chain4j:
+  deepseek:
+    api-key: ${ai_deepseek}
+    model: deepseek-chat
+    url: https://api.deepseek.com/v1
+  xiaomi:
+    api-key: ${ai_xiaomi}
+    model: mimo-v2-flash
+    url: https://api.xiaomimimo.com/v1
+  qwen:
+    api-key: ${ai_qwen}
+    model: qwen-plus
+    url: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+# redis配置
+spring:
+  data:
+    redis:
+      host: dev.com
+      port: 6379
+      database: 0
+      password: V8see@Q4i,ZP7YQ-=x
+      timeout: 10000
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          max-wait: -1ms
+          min-idle: 0
+
+logging:
+  level:
+    root: info
+    org.springframework: info
+    org.hibernate: info
+    com.example: debug
+    io.milvus: debug
+    io.lettuce: debug
+    dev.langchain4j: debug

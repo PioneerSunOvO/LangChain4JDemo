@@ -1,0 +1,56 @@
+server:
+  port: 2011
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+lang-chain4j:
+  deepseek:
+    api-key: ${ai_deepseek}
+    model: deepseek-chat
+    url: https://api.deepseek.com/v1
+  xiaomi:
+    api-key: ${ai_xiaomi}
+    model: mimo-v2-flash
+    url: https://api.xiaomimimo.com/v1
+  qwen:
+    api-key: ${ai_qwen}
+    model: qwen-plus
+    url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  qwen-embed:
+    api-key: ${ai_qwen}
+    model: text-embedding-v4
+    url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  qdrant:
+    host: dev.com
+    port: 6334        # 注意：Java 客户端通常使用 gRPC 端口 6334，而不是 HTTP 的 6333
+    api-key:          # 如果 docker 中没有设置 key，这里留空
+    collection-name: lang-chain4j-demo
+    use-tls: false
+# redis配置
+spring:
+  data:
+    redis:
+      host: dev.com
+      port: 6379
+      database: 0
+      password: V8see@Q4i,ZP7YQ-=x
+      timeout: 10000
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          max-wait: -1ms
+          min-idle: 0
+
+logging:
+  level:
+    root: info
+    org.springframework: info
+    org.hibernate: info
+    com.example: debug
+    io.milvus: debug
+    io.lettuce: debug
+    dev.langchain4j: debug

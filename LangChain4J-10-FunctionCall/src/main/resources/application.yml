@@ -24,7 +24,7 @@ lang-chain4j:
 spring:
   data:
     redis:
-      host: 127.0.0.1
+      host: dev.com
       port: 6379
       database: 0
       password: V8see@Q4i,ZP7YQ-=x
