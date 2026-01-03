@@ -21,6 +21,7 @@
         <module>LangChain4J-07-Memory</module>
         <module>LangChain4J-08-Prompt</module>
         <module>LangChain4J-09-Persistence</module>
+        <module>LangChain4J-10-FunctionCall</module>
     </modules>
 
 
