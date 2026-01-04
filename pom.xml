@@ -24,6 +24,7 @@
         <module>LangChain4J-10-FunctionCall</module>
         <module>LangChain4J-11-Embedding</module>
         <module>LangChain4J-12-RAG</module>
+        <module>LangChain4J-13-MCP</module>
     </modules>
 
 
