@@ -61,19 +61,19 @@ public class MCPController
          * 1.5 @baidumap/mcp-server-baidu-map：要通过 npx 执行的 npm 包名
          * 1.6 BAIDU_MAP_API_KEY 是访问百度地图开放平台API的AK
          */
-        McpTransport transport = new StdioMcpTransport.Builder()
+        McpTransport transport = StdioMcpTransport.builder()
                 .command(List.of("cmd", "/c", "npx", "-y", "@baidumap/mcp-server-baidu-map"))
                 .environment(Map.of("BAIDU_MAP_API_KEY", System.getenv("ai_baidu_map")))
                 .build();
 
         // 2.构建McpClient客户端
-        McpClient mcpClient = new DefaultMcpClient.Builder()
+        McpClient mcpClient = DefaultMcpClient.builder()
                 .transport(transport)
                 .build();
 
         // 3.创建工具集和原生的FunctionCalling类似
         ToolProvider toolProvider = McpToolProvider.builder()
-                                                   .mcpClients(mcpClient)
+                                                   .mcpClients(List.of(mcpClient))
                                                    .build();
 
         // 4.通过AiServivces给我们自定义接口McpService构建实现类并将工具集和大模型赋值给AiService
@@ -104,18 +104,18 @@ public class MCPController
          * 1.5 @amap/mcp-server-gaode-map：要通过 npx 执行的 npm 包名
          * 1.6 AMAP_API_KEY 是访问高德地图开放平台API的AK
          */
-        McpTransport transport = new StdioMcpTransport.Builder()
+        McpTransport transport = StdioMcpTransport.builder()
                 .command(List.of("cmd", "/c", "npx", "-y", "@amap/mcp-server-gaode-map"))
                 .environment(Map.of("AMAP_API_KEY", System.getenv("ai_gaode_map")))
                 .build();
         // 2.构建McpClient客户端
-        McpClient mcpClient = new DefaultMcpClient.Builder()
+        McpClient mcpClient = DefaultMcpClient.builder()
                 .transport(transport)
                 .build();
 
         // 3.创建工具集和原生的FunctionCalling类似
         ToolProvider toolProvider = McpToolProvider.builder()
-                                                   .mcpClients(mcpClient)
+                                                   .mcpClients(List.of(mcpClient))
                                                    .build();
 
         // 4.通过AiServivces给我们自定义接口McpService构建实现类并将工具集和大模型赋值给AiService
