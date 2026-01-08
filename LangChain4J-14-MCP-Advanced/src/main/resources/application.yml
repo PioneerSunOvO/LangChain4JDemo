@@ -1,0 +1,39 @@
+server:
+  port: 2014
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+lang-chain4j:
+  chat:
+    api-key: ${ai_deepseek}
+    model: deepseek-chat
+    url: https://api.deepseek.com/v1
+  embedding:
+    api-key: ${ai_deepseek}
+    model: text-embedding-3-small
+    url: https://api.deepseek.com/v1
+
+# MCP Client 配置
+mcp:
+  stdio:
+    # 示例：Linux/Mac 可直接使用 npx；Windows 请配置为 ["cmd", "/c", "npx", "-y", "@xxx/mcp-server"]
+    command:
+      - npx
+      - -y
+      - @modelcontextprotocol/server-filesystem
+    # 从环境变量取 API Key（如果 MCP Server 需要）
+    api-key-env: ai_baidu_map
+    api-key-name: BAIDU_MAP_API_KEY
+  sse:
+    # MCP SSE 服务地址（示例，需替换为真实 MCP Server）
+    base-url: http://localhost:3000
+    sse-path: /sse
+    message-path: /message
+
+logging:
+  level:
+    root: info
+    dev.langchain4j: info

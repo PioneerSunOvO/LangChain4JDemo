@@ -25,6 +25,7 @@
         <module>LangChain4J-11-Embedding</module>
         <module>LangChain4J-12-RAG</module>
         <module>LangChain4J-13-MCP</module>
+        <module>LangChain4J-14-MCP-Advanced</module>
     </modules>
 
 
